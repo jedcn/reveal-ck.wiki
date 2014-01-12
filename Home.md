@@ -4,6 +4,8 @@ You get to stay focused on a single, text-based file. reveal-ck generates the re
 
 It's easy to get up and running, and once you've got the basics figured out, you won't need to look back.
 
+## Let's get going!
+
 Check out the [Getting Started][getting-started] page for tips on how to get started.
 
 There's also a [FAQ] if you've got specific questions.
