@@ -1,6 +1,6 @@
-## Visual
-
 It's easy to get started with reveal-ck.
+
+## Visual
 
 Here are some quick videos:
 
