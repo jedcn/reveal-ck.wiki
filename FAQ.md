@@ -1,19 +1,19 @@
-## General Questions
+## General
 
 ...
 
-## Markdown Questions
+## Markdown
 
 ...
 
-## Textile Questions
+## Textile
 
 ...
 
-## Slim Questions
+## Slim
 
 ...
 
-## Haml Questions
+## Haml
 
 ...
