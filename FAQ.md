@@ -1,6 +1,6 @@
 ## General
 
-* Is it possible to automatically run the `reveal-ck generate` command each time I change my slides file?
+### Is it possible to automatically run the `reveal-ck generate` command each time I change my slides file?
 
 You can use guard and the [guard-shell][guard-shell] to accomplish this.
 
