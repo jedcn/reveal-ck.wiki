@@ -8,8 +8,14 @@ Start with a `gem install guard-shell`, and then create a `Guardfile` that conta
 
 ```ruby
 guard :shell do
-  watch(/slides(.*)/) { `reveal-ck generate` }
-  watch(/config.yml/) { `reveal-ck generate` }
+  watch(/^slides\.\S{2,7}$/) do |m|
+    puts "Matched with '#{m}'"
+    `reveal-ck generate`
+  end
+  watch(/^config\.yml$/) do |m|
+    puts "Matched with '#{m}'"
+    `reveal-ck generate`
+  end
 end
 ```
 
