@@ -6,7 +6,8 @@ Here are some quick videos:
 
 * [reveal-ck: An Introduction][reveal-ck-introduction] (4 mins)
 * [reveal-ck: Getting Started with Markdown][reveal-ck-getting-started] (6 mins)
-* Getting Started with reveal-ck and Haml (Coming Soon)
+* reveal-ck: Enter the Haml (Coming Soon)
+* reveal-ck: Making Slides with Ruby (Coming Soon)
 
 They were created so that you could watch them all in a row or jump in wherever you'd like.
 
