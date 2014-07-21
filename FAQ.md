@@ -4,6 +4,8 @@
 
 You can use guard and the [guard-shell][guard-shell] to accomplish this.
 
+[guard-shell]: https://github.com/guard/guard-shell
+
 Start with a `gem install guard-shell`, and then create a `Guardfile` that contains this content:
 
 ```ruby
@@ -23,6 +25,29 @@ Then run `guard` in your project. Any changes to a file beginning with "slides" 
 
 You'll then be able to just refresh your browser and see the new content.
 
+### Is it possible to automatically advance the slides?
+
+Yes, reveal.js supports this with a configuration option.
+
+reveal-ck allows you to supply reveal.js configuration options via the `config.yml` file.
+
+Create a file named `config.yml` and add the following to it:
+
+```yml
+revealjs_config:
+  autoSlide: 15000
+```
+
+This will create a presentation where each slide automatically advance 15 seconds.
+
+You can add `loop` and set it to `true` if you want the slides to repeat after they reach the end:
+
+```yml
+revealjs_config:
+  autoSlide: 15000
+  loop: true
+```
+
 ## Markdown
 
 ...
@@ -38,5 +63,3 @@ You'll then be able to just refresh your browser and see the new content.
 ## Haml
 
 ...
-
-[guard-shell]: https://github.com/guard/guard-shell
