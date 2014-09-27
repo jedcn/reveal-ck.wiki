@@ -1,8 +1,21 @@
 It's easy to get started with reveal-ck.
 
+## Copy and Paste
+
+If you've got a terminal open, you can create your first set of slides with the following commands after you run a `gem install reveal-ck`:
+
+```
+echo '
+## I :heart: reveal-ck
+by @jedcn
+' > slides.md
+reveal-ck generate
+open slides/index.html
+```
+
 ## Visual
 
-Here are some quick videos:
+If you'd like some more info about what's going on, here are some quick videos:
 
 * [reveal-ck: An Introduction][reveal-ck-introduction] (4 mins)
 * [reveal-ck: Getting Started with Markdown][reveal-ck-getting-started] (6 mins)
