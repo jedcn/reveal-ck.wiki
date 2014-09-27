@@ -70,16 +70,18 @@ Here's an example if you had a file named `slides.md`:
 </p>
 ```
 
-
-
-## Textile
-
-...
-
-## Slim
-
-...
-
 ## Haml
 
-...
+### Can I put Markdown into my Haml?
+
+Yeah, you can. This is achieved using the "Haml Markdown Filter."
+
+Here's an example of putting markdown into a `%section` in a `slides.haml`:
+
+```haml
+%section
+  :markdown
+    ## Thesis
+    * Point 1
+    * Point 2
+```
