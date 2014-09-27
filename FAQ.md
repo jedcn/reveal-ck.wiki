@@ -1,5 +1,20 @@
 ## General
 
+### What if I run `reveal-ck generate` and it doesn't work?
+
+Try creating a `Gemfile` that contains this:
+
+```ruby
+source 'https://rubygems.org'
+gem 'reveal-ck'
+```
+
+And then running a `bundle` followed by a `bundle exec reveal-ck generate`
+
+There's been [at least one problem][library-conflict-issue] where this has helped isolate libraries in use.
+
+[library-conflict-issue]: https://github.com/jedcn/reveal-ck/issues/17]
+
 ### Is it possible to automatically run the `reveal-ck generate` command each time I change my slides file?
 
 You can use guard and the [guard-shell][guard-shell] to accomplish this.
