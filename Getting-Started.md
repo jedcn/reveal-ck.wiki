@@ -13,6 +13,14 @@ reveal-ck generate
 open slides/index.html
 ```
 
+If you copy-and-paste the above block into your terminal, you'll run those three commands.
+
+The echo will create a file named `slides.md` that contains markdown describing a single slide.
+
+The `reveal-ck generate` command tells the gem to build your slides.
+
+And the `open slides/index.html` tells your (MacOS) system to open a browser to your slides at `slides/index.html`.
+
 ## Visual
 
 If you'd like some more info about what's going on, here are some quick videos:
