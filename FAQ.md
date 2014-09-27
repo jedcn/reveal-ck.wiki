@@ -50,7 +50,27 @@ revealjs_config:
 
 ## Markdown
 
-...
+### Can I put HTML into my markdown?
+
+Sort of.
+
+You can put HTML above or below your markdown, but it can't intermingle. This is allowed in the definition of markdown as "inline html."
+
+Here's an example if you had a file named `slides.md`:
+
+```markdown
+# Introduction
+---
+## Thesis
+* Point 1
+* Point 2
+
+<p class="fragment">
+  Conclusion.. which was not initially visible
+</p>
+```
+
+
 
 ## Textile
 
