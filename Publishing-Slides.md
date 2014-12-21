@@ -4,7 +4,7 @@ The slides created by reveal-ck are static html.
 
 Thankfully, static html is easily published and shared via [Github Pages][github-pages].
 
-## RevealCK and `slides/`
+## reveal-ck and `slides/`
 
 reveal-ck generates slides in the `slides/` directory.
 
