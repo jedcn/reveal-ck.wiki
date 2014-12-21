@@ -38,8 +38,8 @@ When you push `gh-pages` up to origin, your slides will automatically be publish
 
 * Use reveal-ck as you normally would to create slides.
 * Start tracking these slides in git
-* Commit the result, create a repo for it, and push it up to http://github.com.
-* Let's imagine that your slides landed here: https://github.com/jedcn/my-slides
+* Commit the result, create a repo for it, and push it up to https://github.com.
+* Let's imagine that your slides landed here: https://github.com/jedcn/publishing-reveal-ck-slides
 
 ### Step 1: Create a branch named `gh-pages`
 
@@ -53,7 +53,7 @@ Once you've created a `gh-pages`, then return to the original location where you
 
 * Add `slides` to your `.gitignore`
 * Eliminate the generated `./slides` directory with `rm -rf ./slides`
-* Clone the newly created `gh-pages` directory into `./slides` by cloning a single branch, like so: `git clone https://github.com/jedcn/my-slides.git --branch gh-pages --single-branch ./slides`
+* Clone the newly created `gh-pages` directory into `./slides` by cloning a single branch, like so: `git clone https://github.com/jedcn/publishing-reveal-ck-slides.git --branch gh-pages --single-branch ./slides`
 
 ### Step 3: Regenerate Slides, Commit, Push, Repeat
 
@@ -65,7 +65,7 @@ To publish changes (and make future changes):
 * Change directory into `./slides`
 * Look at what's in `index.html` with your browser
 * Commit any changes and then push this branch back up to `gh-pages`, ala, `git push origin gh-pages:gh-pages`
-* View what's at https://jedcn.github.io/my-slides, and circulate this.
+* View what's at https://jedcn.github.io/publishing-reveal-ck-slides, and circulate this to your friends.
 
 You're done!
 
