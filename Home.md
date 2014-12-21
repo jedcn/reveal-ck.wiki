@@ -1,6 +1,12 @@
-With the reveal-ck gem, you author slides in markdown, textile, haml, slim, or even ruby itself.
+With the reveal-ck gem you author slides in markdown.
 
-You get to stay focused on a single, text-based file. reveal-ck generates the rest.
+The slides are displayed in your browser, and are reloaded as you make changes.
+
+Markdown may be too limiting-- and if that happens, you can easily switch to html, erb, haml, slim, or even use a DSL in ruby.
+
+Whatever you choose-- you get to stay focused on a single, text-based file.
+
+reveal-ck generates the rest.
 
 ## Let's get going!
 
