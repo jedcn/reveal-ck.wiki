@@ -4,6 +4,10 @@ The slides created by reveal-ck are static html.
 
 Thankfully, static html is easily published and shared via [Github Pages][github-pages].
 
+What follows is an introduction and general approach for publishing slides. If you'd prefer to see a working example, then you can jump to [jedcn/publishing-reveal-ck-slides][publishing].
+
+[publishing]: https://github.com/jedcn/publishing-reveal-ck-slides
+
 ## reveal-ck and `slides/`
 
 reveal-ck generates slides in the `slides/` directory.
