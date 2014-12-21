@@ -4,15 +4,35 @@ The slides created by reveal-ck are static html.
 
 Thankfully, static html is easily published and shared via [Github Pages][github-pages].
 
-## Github Pages and RevealCK
+## RevealCK and `slides/`
 
 reveal-ck generates slides in the `slides/` directory.
 
-This simple contract allows you to:
+If you've added to `images/` or `css/` to support your presentation, these files are *also* copied into `slides/images` or `slides/css`.
+
+The simple of "put everything in `slides/`" means that `slides/` contains everything you need, and in turn this allows you to:
 
 * zip up the contents of `slides/` and SFTP it to the server of your choice.
 * rsync the contents underneath `slides/` to the web server of your choice.
 * commit the content in `slides/` and then publish and share it via [Github Pages][github-pages].
+
+If you're zipping or rsyncing, I presume you'll handle the details.
+
+However-- if you're using Github Pages we can all follow a common approach.
+
+## reveal-ck and Github Pages
+
+And so, here's how I suggest you go forward:
+
+* Track your main content (the `slides.md`, images, css) on the `master` branch.
+* Add `slides/` to your `.gitignore` over on `master`.
+* Create a `gh-pages` branch that's an "orphan" from your `master` branch
+* Clone `gh-pages` into your `slides/` directory
+* Generate slides as normal
+
+If you do this, you'll commit changes to `master` and you'll commit the generated slides to `gh-pages`.
+
+When you push `gh-pages` up to origin, your slides will automatically be published.
 
 ### Step 0: Create some Slides
 
