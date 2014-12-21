@@ -1,6 +1,6 @@
 With the reveal-ck gem you author slides in markdown.
 
-The slides are displayed in your browser, and are reloaded as you make changes.
+The slides are displayed in your browser, and are reloaded as you make changes in your favorite text editor.
 
 Markdown may be too limiting-- and if that happens, you can easily switch to html, erb, haml, slim, or even use a DSL in ruby.
 
