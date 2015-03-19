@@ -14,7 +14,7 @@ reveal-ck generates slides in the `slides/` directory.
 
 If you've added to `images/` or `css/` to support your presentation, these files are *also* copied into `slides/images` or `slides/css`.
 
-The simple of "put everything in `slides/`" means that `slides/` contains everything you need, and in turn this allows you to:
+The simple idea of "put everything in `slides/`" means that `slides/` contains everything you need, and in turn this allows you to:
 
 * zip up the contents of `slides/` and SFTP it to the server of your choice.
 * rsync the contents underneath `slides/` to the web server of your choice.
