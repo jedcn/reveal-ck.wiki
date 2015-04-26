@@ -41,13 +41,13 @@ When you push `gh-pages` up to origin, your slides will automatically be publish
 ### Step 0: Create some Slides
 
 * Use reveal-ck as you normally would to create slides.
-* Start tracking these slides in git
-* Commit the result, create a repo for it, and push it up to https://github.com.
+* Start tracking these slides in git, but `.gitignore` the `slides/` directory
+* Commit everything but the generated slides, create a repo for your talk, and push what you've got up to https://github.com.
 * Let's imagine that your slides landed here: https://github.com/jedcn/publishing-reveal-ck-slides
 
 ### Step 1: Create a branch named `gh-pages`
 
-Follow [these directions provided by github][github-pages-manual-create] for manually creating a `gh-pages` branch.
+Follow [these directions provided by github][github-pages-manual-create] for manually creating a `gh-pages` branch. **Pro Tip: `cd /tmp` before you do the following**. 
 
 I usually start these directions with `cd /tmp`, meaning, I create a temporary clone on my local machine in the tmp directory. This lets me be sure that I won't impact my original slide presentation.
 
